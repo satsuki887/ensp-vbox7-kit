@@ -37,3 +37,9 @@ CLAUDE.local.md
 /.claude/settings.local.json
 # Browser-automation plugin cache dropped into the working directory.
 /.playwright-mcp/
+
+/.claude/memory/
+
+# cc-client sync
+.stfolder/
+.stignore
