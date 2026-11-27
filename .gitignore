@@ -44,3 +44,4 @@ CLAUDE.local.md
 # cc-client sync
 .stfolder/
 .stignore
+/.ccignore
