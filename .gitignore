@@ -9,6 +9,7 @@
 # Huawei's AR plugin. Generated from your own eNSP by tools/prepare-payload.ps1
 # (also run automatically by installer/安装.bat when missing).
 /installer/payload/VAR_Plugin.dll
+/installer/payload/NGFW_Plugin.dll
 
 # ---- Build output -----------------------------------------------------------
 # build/VBox52.dll and installer/payload/VBox52.dll ARE tracked: the installer
